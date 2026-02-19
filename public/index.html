@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>File Converter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particles -->
+  <div class="particles">
+    <div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div>
+    <div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">B</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Card -->
+  <div class="card">
+    <h1>Convert Your Files</h1>
+
+    <div class="upload-area" id="uploadArea">
+  <input type="file" id="fileInput" name="file" hidden />
+
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+    <path stroke-linecap="round" stroke-linejoin="round"
+      d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"/>
+  </svg>
+
+  <p class="title">Upload Your File</p>
+  <p class="sub">Drag & Drop Here</p>
+</div>
+
+
+    <select id="conversionType">
+  <option value="">Select Conversion Type</option>
+  <option value="png-jpg">PNG to JPG</option>
+  <option value="jpg-png">JPG to PNG</option>
+  <option value="pdf-docx">PDF to Word</option>
+  <option value="docx-pdf">Word to PDF</option>
+  <option value="pptx-pdf">PPT to PDF</option>
+  <option value="mp4-gif">MP4 to GIF</option>
+</select>
+
+
+    <button class="btn" id="convertBtn">Convert Now</button>
+
+    <div class="progress-wrap">
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+  <p class="progress-text">
+    Conversion Progress: <b id="progressText">0%</b>
+  </p>
+</div>
+
+
+    <div class="success">
+      <div class="success-label">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Conversion Complete!
+      </div>
+      <button class="btn btn-sm">Download File</button>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
