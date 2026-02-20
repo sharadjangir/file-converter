@@ -20,7 +20,13 @@ uploadArea.addEventListener("click", () => {
 fileInput.addEventListener("change", () => {
     if (fileInput.files.length > 0) {
         selectedFile = fileInput.files[0];
-        alert("File selected: " + selectedFile.name);
+
+        // Show file name inside upload area
+        const title = uploadArea.querySelector(".title");
+        const sub = uploadArea.querySelector(".sub");
+
+        title.textContent = selectedFile.name;
+        sub.textContent = "File ready to convert";
     }
 });
 
